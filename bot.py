@@ -17,10 +17,10 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, Bot, Me
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, CallbackContext
 
 # ---------------- CONFIG ----------------
-BOT_TOKEN = "YOUR_BOT_TOKEN"
-BOT_USERNAME = "YOUR_BOT_USERNAME"        # provided by you (no @)
-BUY_CREDITS_USERNAME = "YOUR_USERNAME" # contact username (no @)
-ADMIN_IDS = [YOUR_ADMINS_IDS]               # admin numeric IDs
+BOT_TOKEN = "8714904313:AAFuZuXJaeM4U5Swp_tQMDDE9xYnO70tlm4"
+BOT_USERNAME = "Amax_Osint_bot"        # provided by you (no @)
+BUY_CREDITS_USERNAME = "Anonononononon" # contact username (no @)
+ADMIN_IDS = [5451167865]               # admin numeric IDs
 
 # core settings
 REFERRAL_BONUS = 2
